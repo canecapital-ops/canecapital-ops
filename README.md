@@ -10,6 +10,7 @@
 [![Live pages](https://img.shields.io/badge/Live_pages-179-1d4e89?style=for-the-badge)](https://cane.capital/builders/)
 [![MCP servers](https://img.shields.io/badge/MIT_MCP_servers-5_%2B_1_hub-6f42c1?style=for-the-badge)](https://github.com/canecapital-ops/cane-capital-mcp-hub)
 [![Tests](https://img.shields.io/badge/MCP_checks_passing-1%2C327%2F1%2C327-2ea44f?style=for-the-badge)](#-mcp-servers-for-ai-assistants)
+[![Mobile Accessibility](https://img.shields.io/badge/Mobile_Accessibility-100%2F100_on_5%2F5-2ea44f?style=for-the-badge)](#-six-live-websites)
 [![Mobile SEO](https://img.shields.io/badge/Mobile_Lighthouse_SEO-100%2F100_on_5%2F5-2ea44f?style=for-the-badge)](#-six-live-websites)
 [![Days](https://img.shields.io/badge/Days_to_ship-5_incl._Christmas-d4af5f?style=for-the-badge)](#-the-5-day-build-log)
 
@@ -34,19 +35,19 @@
 
 ## 🌐 Six live websites
 
-Page counts are live HTTP 200 pages checked Dec 25, 2026, about 11 PM CT. They include each site's `/embed/` and `/support/` pages. Lighthouse 12.8.2 mobile scores are from the Dec 25, 12:48 PM CT audit of each homepage.
+Page counts are live HTTP 200 pages checked Dec 25, 2026, about 11 PM CT. They include each site's `/embed/` and `/support/` pages. Lighthouse 12.8.2 mobile scores are from the Dec 25, 11:19 PM CT audit of each homepage.
 
-| Site | What it covers | Live pages | Mobile Perf | Mobile A11y | Mobile SEO |
-|---|---|---:|---:|---:|---:|
-| [cane.capital](https://cane.capital/) | Cane Capital LLC company site and network hub | 4 | — | — | — |
-| [HireCostIndex](https://hirecostindex.com/) | Employer payroll cost, EOR, W-2 vs. 1099 | 36 | 92 | 92 | 100 |
-| [EntityFeeIndex](https://entityfeeindex.com/) | US LLC formation, annual report, registered agent fees | 36 | 98 | 92 | 100 |
-| [ContractorBondIndex](https://contractorbondindex.com/) | Contractor licensing, surety bonds, trade insurance | 34 | 93 | 91 | 100 |
-| [StackCostIndex](https://stackcostindex.com/) | AI, automation, voice API and hosting TCO | 36 | 99 | 87 | 100 |
-| [FleetCostIndex](https://fleetcostindex.com/) | Trucking UCR, IFTA, FMCSA authority, cost per mile | 33 | 93 | 90 | 100 |
-| **Total** | **6 live sites** | **179** | | | |
+| Site | What it covers | Live pages | Mobile Accessibility | Mobile SEO |
+|---|---|---:|---:|---:|
+| [cane.capital](https://cane.capital/) | Cane Capital LLC company site and network hub | 4 | — | — |
+| [HireCostIndex](https://hirecostindex.com/) | Employer payroll cost, EOR, W-2 vs. 1099 | 36 | 100 | 100 |
+| [EntityFeeIndex](https://entityfeeindex.com/) | US LLC formation, annual report, registered agent fees | 36 | 100 | 100 |
+| [ContractorBondIndex](https://contractorbondindex.com/) | Contractor licensing, surety bonds, trade insurance | 34 | 100 | 100 |
+| [StackCostIndex](https://stackcostindex.com/) | AI, automation, voice API and hosting TCO | 36 | 100 | 100 |
+| [FleetCostIndex](https://fleetcostindex.com/) | Trucking UCR, IFTA, FMCSA authority, cost per mile | 33 | 100 | 100 |
+| **Total** | **6 live sites** | **179** | | |
 
-The five index sites list 165 URLs in their sitemaps. Mobile accessibility is 87–92 today; contrast fixes are queued to lift it toward 95+.
+The five index sites list 165 URLs in their sitemaps. In the Dec 25, 11:19 PM CT audit, all five index sites scored 100/100 for mobile Accessibility and 100/100 for mobile SEO.
 
 ---
 
